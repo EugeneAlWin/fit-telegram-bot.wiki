@@ -25,19 +25,19 @@
 ## Available commands:
 ### For everyone:
 
-- Get a list of all commands
-- Display the list of groups and subgroups
-- Display the selected subgroup's Labs Quene
-- Get a reminder list
-- Display a list of superusers
-- Sending the schedule of the dean's office
-- Sending a timetable document (pdf)
+- Get a list of all commands.
+- Display the list of groups and subgroups.
+- Display the selected subgroup's Labs Quene.
+- Get a reminder list.
+- Display a list of superusers.
+- Sending the schedule of the dean's office.
+- Sending a timetable document (pdf).
 
 ### For admins:
 
-- Rewriting the group list
-- Generating a Lab Queue
-- Set a group reminder
-- Delete group reminder
-- Grant administrator rights to the selected user
-- Revoke the user's administrator rights
+- Rewriting the group list.
+- Generating a Lab Queue.
+- Set a group reminder.
+- Delete group reminder.
+- Grant administrator rights to the selected user.
+- Revoke the user's administrator rights.
