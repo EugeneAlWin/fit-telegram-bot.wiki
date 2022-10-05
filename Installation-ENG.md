@@ -8,7 +8,7 @@
     * `NEWS_CHAT` - Telegram chat ID (Channel for news) (Messages from VK are forwarded here).
     * `DEFAULT_ADMIN` - Telegram nickname of the user who owns the bot.
     * `GROUP` - Name of the group (ISIT 3-1).
-    * `VK_TOKEN` - Token from the VK page. ПYou can get it [here](https://vkhost.github.io/). I recommend choosing the Kate Mobile app and using an unused page. Required permissions: Access at any time and access to read messages.
+    * `VK_TOKEN` - Token from the VK page. You can get it [here](https://vkhost.github.io/). I recommend choosing the Kate Mobile app and using an unused page. Required permissions: Access at any time and access to read messages.
     * `VK_PEER_ID` - VK Chat ID with news. Calculated as 2000000000 + chat ID. Example: 2000000158. You can see the ID in the address bar (begins with "с". Example: vk.com/im?sel=c158. Write only numbers).
     * `TZ` - Time zone. Not required in the project, used for the server on [heroku.com](https://www.heroku.com). Example: Europe/Minsk.
 4. Install all the dependencies from the requirements.txt (`pip3 install -r requrements.txt`, from the root folder)
